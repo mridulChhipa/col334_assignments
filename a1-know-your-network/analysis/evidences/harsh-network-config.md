@@ -1,0 +1,94 @@
+```
+PS C:\Windows\system32> ipconfig /all
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : HARSH-VIVOBOOK
+   Primary Dns Suffix  . . . . . . . :
+   Node Type . . . . . . . . . . . . : Hybrid
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Unknown adapter Local Area Connection:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : TAP-Windows Adapter V9 for OpenVPN Connect
+   Physical Address. . . . . . . . . : 00-FF-82-28-8E-A4
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+
+Unknown adapter OpenVPN Connect DCO Adapter:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : OpenVPN Data Channel Offload
+   Physical Address. . . . . . . . . :
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter
+   Physical Address. . . . . . . . . : DA-B3-2F-A7-02-F3
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter #2
+   Physical Address. . . . . . . . . : DE-B3-2F-A7-02-F3
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . : iitd.ac.in
+   Description . . . . . . . . . . . : Realtek 8852BE Wireless LAN WiFi 6 PCI-E NIC
+   Physical Address. . . . . . . . . : D8-B3-2F-A7-02-F3
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   IPv6 Address. . . . . . . . . . . : 2001:df4:e000:3fd2:3b26:4895:c869:5ecd(Preferred)
+   Temporary IPv6 Address. . . . . . : 2001:df4:e000:3fd2:d507:a0d7:a404:8706(Preferred)
+   Link-local IPv6 Address . . . . . : fe80::c3ea:5c0f:d690:bd42%7(Preferred)
+   IPv4 Address. . . . . . . . . . . : 10.184.22.42(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.224.0
+   Lease Obtained. . . . . . . . . . : 16 August 2026 22:42:27
+   Lease Expires . . . . . . . . . . : 17 August 2026 02:14:08
+   Default Gateway . . . . . . . . . : fe80::255:242:1%7
+                                       10.184.0.1
+   DHCP Server . . . . . . . . . . . : 10.7.172.209
+   DHCPv6 IAID . . . . . . . . . . . : 131642159
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-2F-87-60-2E-00-4C-E1-86-E4-A5
+   DNS Servers . . . . . . . . . . . : 2001:df4:e000:26::202
+                                       2001:df4:e000:29::104
+                                       2001:df4:e000:29::105
+                                       10.7.172.202
+                                       10.10.1.4
+                                       10.10.1.5
+                                       10.10.2.2
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Ethernet adapter vEthernet (WSL (Hyper-V firewall)):
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Hyper-V Virtual Ethernet Adapter
+   Physical Address. . . . . . . . . : 00-15-5D-B2-C5-B4
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::12c9:5ec5:d561:2b4a%46(Preferred)
+   IPv4 Address. . . . . . . . . . . : 172.29.80.1(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.240.0
+   Default Gateway . . . . . . . . . :
+   DHCPv6 IAID . . . . . . . . . . . : 771757405
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-2F-87-60-2E-00-4C-E1-86-E4-A5
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+PS C:\Windows\system32> whoami
+harsh-vivobook\harsh verma
+```
+
+
